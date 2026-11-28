@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1001,
+  "structure": "umbrella",
+  "slug": "bestwebsitecreation-109",
+  "project": "web-design-services-australia-pros-and-cons-db688fce200d9f021c5",
+  "parent_t1_ref": "bestwebsitecreation-154",
+  "node_role": "feeder",
+  "money_target": "bestwebsitecreation.com.au",
+  "primary_kw": "web design services australia pros and cons",
+  "intended_url": "https://sitesau.github.io/bestwebsitecreation-109/",
+  "tier": "T2",
+  "writeback_nonce": "11fd8bfc23e0c0d2",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/web-design-services-australia-14e65b508fc9ec1386c04ee06665013af/",
+      "anchor": "Web Design Services Australia: A Practical Buyer Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
